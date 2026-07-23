@@ -236,3 +236,5 @@ function sendContactMessage() {
 function validateEmail(email) {
     return email.includes("@") && email.includes(".");
 }
+thearatoemofficial
+@@0966622798Tr
